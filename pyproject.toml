@@ -1,7 +1,7 @@
 [project]
 name = "securigen-intel-api"
 version = "0.1.0"
-description = "Add your description here"
+description = "Threat intelligence API serving real attack requests captured by a SecuriGen honeypot"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

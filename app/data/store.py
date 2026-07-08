@@ -40,7 +40,7 @@ def build_store(attacks: list[AttackLog]) -> AttackStore:
             unique_ips.add(attack.source_ip)
 
     timestamps = [a.timestamp for a in attacks]
-    date_range = (min(timestamps), max(timestamps))
+    date_range = (min(timestamps), max(timestamps)) if timestamps else (datetime.min, datetime.min)
 
     return AttackStore(
         attacks=attacks,
